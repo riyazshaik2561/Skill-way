@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Skill Way</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f7f6;--fg:#10312b;--go:#0b6e5f;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1f1c;--fg:#e4f2ee;--go:#5fd1b8;--on:#06231d}}
+body{margin:0;padding:20px;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+button{width:100%;padding:16px;border:0;border-radius:12px;background:var(--go);color:var(--on);font:600 18px system-ui}
+li.done{text-decoration:line-through;opacity:.6}
+</style></head><body>
+<h1>Skill Way</h1><p id="status" role="status">Loading your roadmap…</p>
+<ol id="roadmap"></ol><button id="talk" disabled>Start talking</button>
+<div id="log" aria-live="polite"></div><script src="app.js"></script></body></html>
